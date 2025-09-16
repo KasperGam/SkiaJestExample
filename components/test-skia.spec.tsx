@@ -1,3 +1,6 @@
+/**
+ * @jest-environment @shopify/react-native-skia/jestEnv.mjs
+ */
 import React from "react";
 import { cleanup, render } from "@testing-library/react-native";
 import TestSkia from "./test-skia";

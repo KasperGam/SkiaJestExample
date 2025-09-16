@@ -9,7 +9,7 @@ const config: Config = {
   transformIgnorePatterns: [
     "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|@shopify/react-native-skia|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@sentry/react-native|native-base|react-native-svg)",
   ],
-  setupFiles: ["@shopify/react-native-skia/jestSetup.mjs"],
+  setupFiles: ["@shopify/react-native-skia/jestSetup.js"],
 };
 
 export default config;
